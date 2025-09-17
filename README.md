@@ -24,3 +24,9 @@ This is a project template for Agentic Coding with [Pocket Flow](https://github.
   - Check out the [Agentic Coding Guidance](https://the-pocket.github.io/PocketFlow/guide.html)
     
   - Check out the [YouTube Tutorial](https://www.youtube.com/@ZacharyLLM?sub_confirmation=1)
+
+## Project Docs
+- `docs/system_overview.md` records the current flow structure, shared store layers, and utility contracts.
+
+## Development
+- Run `python -m pytest` to execute the deterministic unit and integration tests.
